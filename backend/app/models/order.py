@@ -1,19 +1,19 @@
 from app.extensions import db
 
 class Order(db.Model):
-    __tablename__ = "orders"
+    __tablename__ = "pedidos"
 
     id = db.Column(db.Integer, primary_key=True)
 
     user_id = db.Column(
         db.Integer,
-        db.ForeignKey("users.id"),
+        db.ForeignKey("usuarios.id"),
         nullable=False
     )
 
     address_id = db.Column(
         db.Integer,
-        db.ForeignKey("addresses.id"),
+        db.ForeignKey("enderecos.id"),
         nullable=True
     )
 

@@ -1,13 +1,13 @@
 from app.extensions import db
 
 class Product(db.Model):
-    __tablename__ = "products"
+    __tablename__ = "produtos"
 
     id = db.Column(db.Integer, primary_key=True)
 
     restaurant_id = db.Column(
         db.Integer,
-        db.ForeignKey("restaurants.id"),
+        db.ForeignKey("restaurantes.id"),
         nullable=False
     )
 

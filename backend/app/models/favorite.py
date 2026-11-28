@@ -3,25 +3,25 @@ from sqlalchemy import CheckConstraint, UniqueConstraint
 from app.extensions import db
 
 class Favorite(db.Model):
-    __tablename__ = "favorites"
+    __tablename__ = "favoritos"
 
     id = db.Column(db.Integer, primary_key=True)
 
     user_id = db.Column(
         db.Integer,
-        db.ForeignKey("users.id"),
+        db.ForeignKey("usuarios.id"),
         nullable=False
     )
 
     restaurant_id = db.Column(
         db.Integer,
-        db.ForeignKey("restaurants.id"),
+        db.ForeignKey("restaurantes.id"),
         nullable=True
     )
 
     product_id = db.Column(
         db.Integer,
-        db.ForeignKey("products.id"),
+        db.ForeignKey("produtos.id"),
         nullable=True
     )
 

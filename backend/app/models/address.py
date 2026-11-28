@@ -1,13 +1,13 @@
 from app.extensions import db
 
 class Address(db.Model):
-    __tablename__ = "addresses"
+    __tablename__ = "enderecos"
 
     id = db.Column(db.Integer, primary_key=True)
 
     user_id = db.Column(
         db.Integer,
-        db.ForeignKey("users.id"),
+        db.ForeignKey("usuarios.id"),
         nullable=False
     )
 

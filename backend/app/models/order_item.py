@@ -2,19 +2,19 @@ from app.extensions import db
 from sqlalchemy import UniqueConstraint
 
 class OrderItem(db.Model):
-    __tablename__ = "order_items"
+    __tablename__ = "itens_pedido"
 
     id = db.Column(db.Integer, primary_key=True)
 
     order_id = db.Column(
         db.Integer,
-        db.ForeignKey("orders.id"),
+        db.ForeignKey("pedidos.id"),
         nullable=False
     )
 
     product_id = db.Column(
         db.Integer,
-        db.ForeignKey("products.id"),
+        db.ForeignKey("produtos.id"),
         nullable=False
     )
 

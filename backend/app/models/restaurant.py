@@ -1,13 +1,13 @@
 from app.extensions import db
 
 class Restaurant(db.Model):
-    __tablename__ = "restaurants"
+    __tablename__ = "restaurantes"
 
     id = db.Column(db.Integer, primary_key=True)
 
     user_id = db.Column(
         db.Integer,
-        db.ForeignKey("users.id"),
+        db.ForeignKey("usuarios.id"),
         nullable=False
     )
 
